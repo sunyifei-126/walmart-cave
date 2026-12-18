@@ -1,0 +1,2 @@
+{"features":{"visits":11,"basket":36.5,"recency":2,"affinity":0.8},"candidates":{"delivery":{"value":3.5},"reward":{"value":2.0},"signup":{"value":1.4},"orders":{"value":0.7}}}
+{"features":{"visits":3,"basket":15,"recency":12,"affinity":-0.6},"candidates":{"orders":{"value":0.7},"reward":{"value":2.1},"signup":{"value":1.4}}}

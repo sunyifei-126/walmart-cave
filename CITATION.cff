@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the CaVE paper when using the method."
+title: "CaVE in PyTorch for heterogeneous conversion ranking"
+authors:
+  - name: "CaVE PyTorch project contributors"
+version: 0.1.0
+type: software
+license: MIT
+preferred-citation:
+  type: article
+  title: "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions"
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.25649"
+  doi: "10.48550/arXiv.2612.25649"
+  authors:
+    - family-names: "Gopalakrishnan"
+      given-names: "Keerthi"
+    - family-names: "Inan"
+      given-names: "Aysenur"
+    - family-names: "Prakash"
+      given-names: "Abhinav"
+    - family-names: "Arora"
+      given-names: "Yokila"
+    - family-names: "Kumar"
+      given-names: "Sushant"
+    - family-names: "Achan"
+      given-names: "Kannan"

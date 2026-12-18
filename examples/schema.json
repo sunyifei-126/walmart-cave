@@ -1,0 +1,9 @@
+{
+  "features": ["visits", "basket", "recency", "affinity"],
+  "types": {
+    "delivery": "count",
+    "reward": "continuous",
+    "signup": "binary",
+    "orders": "count"
+  }
+}
